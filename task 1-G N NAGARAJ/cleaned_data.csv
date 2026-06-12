@@ -1,0 +1,61 @@
+Order_ID,Product,Qty,Value,Status,City,Order_Date
+44914,Aero-Pro,2,1978.9,Delivered,Mumbai,2024-10-25
+44960,Aero-Pro,4,2060.8,Shipped,Bengaluru,2024-10-18
+44943,Nexus-X,2,940.0,Shipped,Puducherry,2024-03-20
+44926,Nexus-X,2,388.0,Delivered,Bengaluru,2024-09-20
+44912,Nexus-X,2,2500.0,Cancelled,Mumbai,2024-02-03
+44907,Quantum-S,1,1744.71,Processing,Mumbai,2024-10-22
+44941,Pulse Mini,3,569.9,Processing,Bengaluru,2024-07-08
+44909,Vortex Lite,4,1978.9,Shipped,Mumbai,2024-06-30
+44903,Pulse Mini,2,2203.85,Processing,Mumbai,2024-04-22
+44905,Aero-Pro,2,2879.2,Processing,Puducherry,2024-07-13
+44938,Pulse Mini,5,310.0,Cancelled,Puducherry,2024-06-10
+44913,Pulse Mini,3,794.4,Cancelled,Puducherry,2024-03-14
+44932,Pulse Mini,1,2912.0,Shipped,Mumbai,2024-09-05
+44917,Pulse Mini,4,1680.52,Processing,Bengaluru,2024-10-01
+44935,Vortex Lite,2,2911.39,Shipped,Puducherry,2024-02-01
+44959,Pulse Mini,3,2066.3,Cancelled,Mumbai,2024-10-10
+44929,Quantum-S,1,2084.42,Processing,Bengaluru,2024-07-25
+44936,Nexus-X,1,1834.7,Processing,Bengaluru,2024-01-30
+44950,Pulse Mini,2,2791.0,Shipped,Bengaluru,2024-07-30
+44928,Quantum-S,2,463.11,Cancelled,Mumbai,2024-08-04
+44919,Pulse Mini,1,2636.5,Shipped,Puducherry,2024-04-11
+44910,Vortex Lite,1,1905.0,Processing,Bengaluru,2024-03-24
+44937,Aero-Pro,1,1978.9,Shipped,Mumbai,2024-03-02
+44901,Nexus-X,1,1978.9,Shipped,Bengaluru,2024-02-22
+44952,Nexus-X,4,2641.1,Shipped,Bengaluru,2024-08-23
+44924,Quantum-S,3,1425.68,Cancelled,Bengaluru,2024-05-06
+44954,Nexus-X,3,1182.21,Shipped,Puducherry,2024-06-18
+44949,Vortex Lite,2,2108.79,Processing,Puducherry,2024-10-13
+44947,Nexus-X,2,2845.14,Shipped,Puducherry,2024-01-19
+44931,Vortex Lite,4,898.0,Cancelled,Puducherry,2024-02-20
+44953,Vortex Lite,2,823.19,Shipped,Mumbai,2024-06-17
+44916,Nexus-X,2,1955.85,Cancelled,Bengaluru,2024-07-16
+44955,Nexus-X,2,699.0,Shipped,Bengaluru,2024-08-10
+44908,Nexus-X,1,2050.5,Processing,Bengaluru,2024-02-21
+44930,Nexus-X,2,735.45,Cancelled,Bengaluru,2024-08-04
+44951,Aero-Pro,3,2389.7,Shipped,Bengaluru,2024-05-16
+44934,Quantum-S,3,1383.42,Processing,Puducherry,2024-03-20
+44906,Vortex Lite,3,1978.9,Shipped,Puducherry,2024-10-01
+44946,Aero-Pro,3,1978.9,Shipped,Puducherry,2024-10-14
+44902,Pulse Mini,4,288.0,Shipped,Bengaluru,2024-09-15
+44940,Nexus-X,1,1482.2,Processing,Bengaluru,2024-10-02
+44923,Vortex Lite,2,2641.8,Shipped,Puducherry,2024-04-12
+44948,Pulse Mini,5,614.0,Processing,Puducherry,2024-07-05
+44918,Vortex Lite,1,1021.0,Shipped,Bengaluru,2024-05-14
+44927,Vortex Lite,4,799.0,Shipped,Puducherry,2024-05-04
+44915,Vortex Lite,2,2992.0,Processing,Puducherry,2024-02-16
+44945,Vortex Lite,1,457.4,Delivered,Bengaluru,2024-01-02
+44921,Nexus-X,3,2659.4,Shipped,Bengaluru,2024-05-03
+44933,Aero-Pro,4,2726.0,Cancelled,Bengaluru,2024-07-18
+44939,Aero-Pro,3,867.3,Shipped,Mumbai,2024-08-22
+44956,Vortex Lite,4,1896.38,Shipped,Mumbai,2024-10-22
+44942,Aero-Pro,4,2533.49,Delivered,Puducherry,2024-01-05
+44958,Quantum-S,1,2855.8,Processing,Mumbai,2024-03-04
+44944,Vortex Lite,5,788.8,Shipped,Mumbai,2024-09-15
+44911,Quantum-S,3,2969.67,Shipped,Puducherry,2024-04-22
+44920,Vortex Lite,2,1709.26,Processing,Mumbai,2024-09-07
+44922,Nexus-X,4,2483.87,Shipped,Bengaluru,2024-08-31
+44957,Vortex Lite,1,2184.0,Processing,Puducherry,2024-04-10
+44904,Pulse Mini,3,2465.0,Shipped,Mumbai,2024-06-23
+44925,Nexus-X,3,257.9,Shipped,Bengaluru,2024-01-04

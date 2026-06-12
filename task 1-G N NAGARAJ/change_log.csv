@@ -1,0 +1,12 @@
+Change_ID,Description,Impact,Status
+CR001,Imputed missing 'Qty' values using Median,Filled 5 records with median value 2.0,Resolved
+CR002,Imputed missing 'Value' values using Median,Filled 6 records with median value 1978.9,Resolved
+CR003,Imputed missing 'Status' values using Mode,Filled 5 records with mode value 'Shipped',Resolved
+CR004,Imputed missing 'City' values using Mode,Filled 6 records with mode value 'Pondicherry',Resolved
+CR005,Removed fully duplicate rows,Removed 5 duplicate rows,Resolved
+CR006,Removed duplicate Order_ID records (kept first occurrence),Removed 4 duplicate Order_IDs,Resolved
+CR007,"Standardized 'Product' and 'Status' text (trimmed whitespace, applied Title Case)",Fixed casing/whitespace inconsistencies across all records,Resolved
+CR008,"Standardized 'City' names to a single canonical spelling (e.g., Bangalore/BLR/Bangaluru -> Bengaluru, Pondicherry -> Puducherry)",Reduced unique city values from 7 to 3,Resolved
+CR009,"Converted 'Order_Date' to ISO 8601 format (YYYY-MM-DD) from mixed formats (DD/MM/YYYY, MM-DD-YYYY, DD-Mon-YYYY)",Standardized 60 of 60 date records,Resolved
+CR010,Rounded 'Value' column to 2 decimal places,Standardized numeric precision across all records,Resolved
+CR011,Final verification check for Project 2 readiness,"Duplicate IDs = 0, Invalid dates = 0",Passed
